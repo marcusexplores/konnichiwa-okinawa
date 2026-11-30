@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import openGraphImage from '../../../app/opengraph-image.png';
 
-interface MetadataConfiguration {
+export interface MetadataConfiguration {
   url: string;
   title?: string | { default: string; template: string };
   description: string;
