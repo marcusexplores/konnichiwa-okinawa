@@ -4,7 +4,11 @@ import { ImageGrid } from '@/src/common/components/image';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
+import AirportPhoto from '@/public/images/photo-day-1-airport.webp';
+import AirportShuttlePhoto from '@/public/images/photo-day-1-airport-shuttle.webp';
+import DaifukuPhoto from '@/public/images/photo-day-1-daifuku.webp';
 import PlanePhoto from '@/public/images/photo-day-1-plane.webp';
+import TrainMapPhoto from '@/public/images/photo-day-1-train-map.webp';
 
 export const ItineraryDay1 = () => {
   return (
@@ -25,10 +29,22 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
+        <ImageGrid images={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
+      </PageSection>
+
+      <PageSection>
         <ImageGrid
-          images={[PlanePhoto]}
-          classNames={{ root: 'sm:w-3/4 lg:w-1/2' }}
+          images={[AirportPhoto, AirportShuttlePhoto]}
+          classNames={{ root: 'flex' }}
         />
+      </PageSection>
+
+      <PageSection>
+        <ImageGrid images={[TrainMapPhoto]} />
+      </PageSection>
+
+      <PageSection>
+        <ImageGrid images={[DaifukuPhoto]} classNames={{ root: 'sm:w-3/4' }} />
       </PageSection>
     </div>
   );
