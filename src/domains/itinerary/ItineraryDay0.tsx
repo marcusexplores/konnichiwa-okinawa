@@ -6,6 +6,7 @@ import { Tipbox } from '@/src/common/components/tipbox';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
 import DeparturePhoto from '@/public/images/photo-day-0-departure.webp';
+import PlanePhoto from '@/public/images/photo-day-0-plane.webp';
 import SatsBreadPhoto from '@/public/images/photo-day-0-sats-bread.webp';
 import SatsCakesPhoto from '@/public/images/photo-day-0-sats-cakes.webp';
 import SatsCerealPhoto from '@/public/images/photo-day-0-sats-cereal.webp';
@@ -18,10 +19,13 @@ import SatsLaksaBoyPhoto from '@/public/images/photo-day-0-sats-laksa-boy.webp';
 import SatsLaksaPhoto from '@/public/images/photo-day-0-sats-laksa-done.webp';
 import SatsLaksaRawPhoto from '@/public/images/photo-day-0-sats-laksa-raw.webp';
 import SatsLaksaSoupPhoto from '@/public/images/photo-day-0-sats-laksa-soup.webp';
+import SatsLoungePhoto from '@/public/images/photo-day-0-sats-lounge.webp';
 import SatsMeeSiamPhoto from '@/public/images/photo-day-0-sats-meesiam.webp';
 import SatsOverviewPhoto from '@/public/images/photo-day-0-sats-overview.webp';
 import SatsRicePhoto from '@/public/images/photo-day-0-sats-rice.webp';
 import SatsSaladPhoto from '@/public/images/photo-day-0-sats-salad.webp';
+import SatsShowerPhoto from '@/public/images/photo-day-0-sats-shower.webp';
+import SatsToiletPhoto from '@/public/images/photo-day-0-sats-toilet.webp';
 import SatsToppingPhoto from '@/public/images/photo-day-0-sats-topping.webp';
 
 export const ItineraryDay0 = () => {
@@ -90,10 +94,25 @@ export const ItineraryDay0 = () => {
           ]}
           maxVisible={2}
           classNames={{
-            root: 'grid-cols-2',
+            root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
             thumbnails: ['row-span-2', 'row-span-1', 'row-span-1'],
           }}
         />
+      </PageSection>
+
+      <PageSection>
+        <ImageGrid
+          images={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
+          maxVisible={2}
+          classNames={{
+            root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
+            thumbnails: ['col-span-2'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <ImageGrid images={[PlanePhoto]} classNames={{ root: 'lg:w-3/4' }} />
       </PageSection>
 
       <PageSection>
