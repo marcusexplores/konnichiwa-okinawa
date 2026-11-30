@@ -34,9 +34,9 @@ export const ItineraryDay0 = () => {
       <PageSection type={PAGE_SECTION_TYPE.HEADER_BANNER}>
         <ItineraryDayBanner
           image={BackgroundImage}
-          day="01"
-          title="Shuri Castle Park"
-          subtitle="首里城公園"
+          day="0"
+          title="Changi Airport"
+          subtitle="チャンギ空港"
           descriptions={[
             'シンガポールの街を背に',
             '高鳴る胸は雲を抜け',
