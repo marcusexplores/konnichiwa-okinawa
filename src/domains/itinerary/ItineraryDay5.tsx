@@ -4,7 +4,7 @@ import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
-import PlanePhoto from '@/public/images/photo-day-1-plane.webp';
+import PlanePhoto from '@/public/photos/photo-day-1-plane.webp';
 
 export const ItineraryDay5 = () => {
   return (
