@@ -49,7 +49,7 @@ export const ItineraryDay0 = () => {
       <PageSection>
         <MediaGrid
           items={[DeparturePhoto]}
-          classNames={{ root: 'sm:w-3/4 lg:w-1/2' }}
+          classNames={{ root: 'sm:w-3/4 lg:w-3/5' }}
         />
       </PageSection>
 
@@ -94,8 +94,8 @@ export const ItineraryDay0 = () => {
           ]}
           maxVisible={2}
           classNames={{
-            root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
-            thumbnails: ['row-span-2'],
+            root: 'grid-cols-8 md:w-3/4',
+            thumbnails: ['col-span-3 row-span-2', 'col-span-5', 'col-span-5'],
           }}
         />
       </PageSection>
@@ -103,10 +103,10 @@ export const ItineraryDay0 = () => {
       <PageSection>
         <MediaGrid
           items={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
-          maxVisible={2}
+          maxVisible={1}
           classNames={{
-            root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
-            thumbnails: ['col-span-2'],
+            root: 'grid-cols-7 lg:w-3/4',
+            thumbnails: ['col-span-5', 'col-span-2'],
           }}
         />
       </PageSection>
