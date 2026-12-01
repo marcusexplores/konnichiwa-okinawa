@@ -1,4 +1,4 @@
-import { Video } from '@/src/common/components/video/Video';
+import { Video } from '@/src/common/components/media';
 import { TripStatCard } from './TripStatCard';
 
 export const OverviewSection = () => {

@@ -1,6 +1,6 @@
 'use client';
 
-import { ImageGrid } from '@/src/common/components/image';
+import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
@@ -20,7 +20,7 @@ export const ItineraryDay8 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
       </PageSection>
     </div>
   );

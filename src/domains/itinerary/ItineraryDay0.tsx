@@ -1,6 +1,6 @@
 'use client';
 
-import { ImageGrid } from '@/src/common/components/image';
+import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { Tipbox } from '@/src/common/components/tipbox';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
@@ -47,15 +47,15 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[DeparturePhoto]}
+        <MediaGrid
+          items={[DeparturePhoto]}
           classNames={{ root: 'sm:w-3/4 lg:w-1/2' }}
         />
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[
+        <MediaGrid
+          items={[
             SatsEntrancePhoto,
             SatsOverviewPhoto,
             SatsToppingPhoto,
@@ -85,8 +85,8 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[
+        <MediaGrid
+          items={[
             SatsLaksaBoyPhoto,
             SatsLaksaSoupPhoto,
             SatsLaksaRawPhoto,
@@ -101,8 +101,8 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
+        <MediaGrid
+          items={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
           maxVisible={2}
           classNames={{
             root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
@@ -112,7 +112,7 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[PlanePhoto]} classNames={{ root: 'lg:w-3/4' }} />
+        <MediaGrid items={[PlanePhoto]} classNames={{ root: 'lg:w-3/4' }} />
       </PageSection>
 
       <PageSection>

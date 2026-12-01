@@ -15,7 +15,15 @@ export const Video = ({ src, type = 'video/mp4', ...props }: VideoProps) => {
   const source = `${videoBasePath}${src}`;
 
   return (
-    <video autoPlay muted loop playsInline preload="auto" {...props}>
+    <video
+      key={source}
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="auto"
+      {...props}
+    >
       <source src={source} type={type} />
       Your browser does not support the video tag.
     </video>

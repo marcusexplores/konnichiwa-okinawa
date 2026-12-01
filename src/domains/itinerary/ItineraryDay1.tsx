@@ -1,6 +1,6 @@
 'use client';
 
-import { ImageGrid } from '@/src/common/components/image';
+import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
@@ -40,27 +40,27 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[AirportPhoto, AirportShuttlePhoto]}
+        <MediaGrid
+          items={[AirportPhoto, AirportShuttlePhoto]}
           classNames={{ root: 'flex' }}
         />
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[TrainMapPhoto]} />
+        <MediaGrid items={[TrainMapPhoto]} />
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[DaifukuPhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[DaifukuPhoto]} classNames={{ root: 'sm:w-3/4' }} />
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[EbisuBashiSujiPhoto, TakoStallPhoto, TakoFoodPhoto]}
+        <MediaGrid
+          items={[EbisuBashiSujiPhoto, TakoStallPhoto, TakoFoodPhoto]}
           classNames={{
             root: 'grid-cols-3 sm:w-3/4',
             thumbnails: ['col-span-2 row-span-1', 'row-span-2', 'col-span-2'],
@@ -69,8 +69,8 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid
-          images={[
+        <MediaGrid
+          items={[
             NambaStationPhoto,
             FruitSandwichPhoto,
             YakitoriPhoto,
@@ -91,26 +91,19 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <ImageGrid images={[HotelPhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[HotelPhoto]} classNames={{ root: 'sm:w-3/4' }} />
       </PageSection>
 
-      <PageSection className="flex gap-1">
-        <ImageGrid
-          images={[DenDenTownPhoto, BlueBoxPhoto]}
+      <PageSection>
+        <MediaGrid
+          items={[
+            DenDenTownPhoto,
+            BlueBoxPhoto,
+            { type: 'video', src: 'day-1-gachapon.mp4' },
+          ]}
           classNames={{ root: 'flex' }}
+          maxVisible={1}
         />
-        {/* <video
-          src={'/videos/day-1-gachapon.mp4'}
-          // poster={poster}
-          controls
-          playsInline
-          preload="metadata"
-          className="aspect-video object-cover"
-        >
-          <p className="p-4 text-white">
-            Your browser does not support the video tag.
-          </p>
-        </video> */}
       </PageSection>
     </div>
   );
