@@ -25,20 +25,23 @@ const descriptionLineHeight = descriptionFontSize + 20;
 interface ItineraryDayBannerProps {
   image: StaticImageData;
   day: string;
+  date: string;
   title: string;
-  subtitle: string;
   descriptions: string[];
 }
 
 export const ItineraryDayBanner = ({
   image,
   day,
+  date,
   title,
-  subtitle,
   descriptions = [],
 }: ItineraryDayBannerProps) => {
   return (
     <div className="relative aspect-video h-full w-full overflow-hidden">
+      {/* Preload the SVG image at high priority */}
+      <link rel="preload" as="image" href={image.src} fetchPriority="high" />
+
       <svg
         className="absolute inset-0"
         viewBox={`0 0 ${bannerWidth} ${bannerHeight}`}
@@ -95,23 +98,24 @@ export const ItineraryDayBanner = ({
 
         <text
           x="150"
-          y="575"
+          y="565"
+          fontSize="30"
+          fontWeight="500"
+          fontFamily="serif"
+          fill={'#90A1B9'}
+        >
+          {date}
+        </text>
+
+        <text
+          x="150"
+          y="645"
           fontSize="65"
           fontWeight="900"
           fontFamily="Georgia, 'Times New Roman', serif"
           fill={'#1b3d2f'}
         >
           {title}
-        </text>
-        <text
-          x="150"
-          y="650"
-          fontSize="25"
-          fontWeight="500"
-          fontFamily="Georgia, 'Times New Roman', serif"
-          fill={'#90A1B9'}
-        >
-          {subtitle}
         </text>
 
         {/* Separator */}

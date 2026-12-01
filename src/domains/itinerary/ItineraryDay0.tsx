@@ -35,8 +35,8 @@ export const ItineraryDay0 = () => {
         <ItineraryDayBanner
           image={BackgroundImage}
           day="0"
-          title="Changi Airport"
-          subtitle="チャンギ空港"
+          date="15 November 2026"
+          title="And So It Begins..."
           descriptions={[
             'シンガポールの街を背に',
             '高鳴る胸は雲を抜け',

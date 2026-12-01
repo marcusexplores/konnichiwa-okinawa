@@ -17,13 +17,13 @@ export const ItineraryDay1 = () => {
         <ItineraryDayBanner
           image={BackgroundImage}
           day="01"
-          title="Den Den Town"
-          subtitle="でんでんタウン"
+          date="16 November 2026"
+          title="Ready, Set, Osaka"
           descriptions={[
-            'やっとでんでんタウンに帰ってきたよ',
+            'やっと大阪に帰ってきたよ',
             '憧れのお宝が僕らを待っている',
             'お財布の中身を全部使い切ろう',
-            '今日は倒れるまで買いまくるぞ！',
+            '今日は倒れるまで買いまくるぞ',
           ]}
         />
       </PageSection>
