@@ -95,7 +95,7 @@ export const ItineraryDay0 = () => {
           maxVisible={2}
           classNames={{
             root: 'grid-cols-2 sm:w-3/4 lg:w-1/2',
-            thumbnails: ['row-span-2', 'row-span-1', 'row-span-1'],
+            thumbnails: ['row-span-2'],
           }}
         />
       </PageSection>
