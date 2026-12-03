@@ -17,6 +17,10 @@ import MarioKartRulePhoto from '@/public/photos/day-2-nintendo-kart-rule.webp';
 import MarioKartSelfiePhoto from '@/public/photos/day-2-nintendo-kart-selfie.webp';
 import MarioKartVanPhoto from '@/public/photos/day-2-nintendo-kart-van.webp';
 import MarioKartWefiePhoto from '@/public/photos/day-2-nintendo-kart-wefie.webp';
+import DonkeyKongAreaPhoto from '@/public/photos/day-2-nintendo-kong-area.webp';
+import DonkeyKongCartPhoto from '@/public/photos/day-2-nintendo-kong-cart.webp';
+import DonkeyKongHotdogPhoto from '@/public/photos/day-2-nintendo-kong-hotdog.webp';
+import DonkeyKongStagePhoto from '@/public/photos/day-2-nintendo-kong-stage.webp';
 import NintendoQueuePhoto from '@/public/photos/day-2-nintendo-queue.webp';
 import NintendoShowdownEntrancePhoto from '@/public/photos/day-2-nintendo-showdown-entrance.webp';
 import NintendoShowdownInsidePhoto from '@/public/photos/day-2-nintendo-showdown-inside.webp';
@@ -94,6 +98,22 @@ export const ItineraryDay2 = () => {
           classNames={{
             root: 'grid-cols-12 md:w-3/4',
             thumbnails: ['col-span-5 row-span-2', 'col-span-7', 'col-span-7'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            DonkeyKongHotdogPhoto,
+            DonkeyKongAreaPhoto,
+            DonkeyKongStagePhoto,
+            DonkeyKongCartPhoto,
+          ]}
+          maxVisible={1}
+          classNames={{
+            root: 'grid-cols-7 lg:w-3/4',
+            thumbnails: ['col-span-2', 'col-span-5'],
           }}
         />
       </PageSection>
