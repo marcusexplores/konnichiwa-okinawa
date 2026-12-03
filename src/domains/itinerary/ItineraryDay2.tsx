@@ -4,8 +4,10 @@ import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
-import FrierenEatPhoto from '@/public/photos/day-2-cafe-frieren.webp';
+import FrierenCafeEatPhoto from '@/public/photos/day-2-cafe-frieren.webp';
+import FrierenCafeCosplayPhoto from '@/public/photos/day-2-cafe-frieren-cosplay.webp';
 import FrierenCafeEntrancePhoto from '@/public/photos/day-2-cafe-frieren-entrance.webp';
+import FrierenCafeWefiePhoto from '@/public/photos/day-2-cafe-frieren-wefie.webp';
 import ZoroPhoto from '@/public/photos/day-2-cafe-zoro.webp';
 import EntranceCrowdPhoto from '@/public/photos/day-2-entrance-crowd.webp';
 import EntranceGatePhoto from '@/public/photos/day-2-entrance-gate.webp';
@@ -15,6 +17,10 @@ import FrierenChestPhoto from '@/public/photos/day-2-frieren-chest.webp';
 import FrierenEntrancePhoto from '@/public/photos/day-2-frieren-entrance.webp';
 import FrierenScriptPhoto from '@/public/photos/day-2-frieren-script.webp';
 import FrierenStreetPhoto from '@/public/photos/day-2-frieren-street.webp';
+import HarryPotterCastlePhoto from '@/public/photos/day-2-harry-castle.webp';
+import HarryPotterCastleLightPhoto from '@/public/photos/day-2-harry-castle-light.webp';
+import HarryPotterTownPhoto from '@/public/photos/day-2-harry-town.webp';
+import HarryPotterTrainPhoto from '@/public/photos/day-2-harry-train.jpg';
 import HotdogPhoto from '@/public/photos/day-2-hotdog.webp';
 import MinionPhoto from '@/public/photos/day-2-minion.webp';
 import MinionEntrancePhoto from '@/public/photos/day-2-minion-entrance.webp';
@@ -38,6 +44,9 @@ import NintendoShowdownEntrancePhoto from '@/public/photos/day-2-nintendo-showdo
 import NintendoShowdownInsidePhoto from '@/public/photos/day-2-nintendo-showdown-inside.webp';
 import NintendoWatchPhoto from '@/public/photos/day-2-nintendo-watch.webp';
 import HamikumaPopcornPhoto from '@/public/photos/day-2-popcorn.webp';
+import RamenDryPhoto from '@/public/photos/day-2-ramen-dry.webp';
+import RamenShopPhoto from '@/public/photos/day-2-ramen-shop.webp';
+import RamenSoupPhoto from '@/public/photos/day-2-ramen-soup.webp';
 import SadakoPhoto from '@/public/photos/day-2-sadako.webp';
 
 export const ItineraryDay2 = () => {
@@ -137,6 +146,10 @@ export const ItineraryDay2 = () => {
       </PageSection>
 
       <PageSection>
+        Frieren: Beyond Journey&apos;s End Story Walk -- Echoes of Adventure
+      </PageSection>
+
+      <PageSection>
         <MediaGrid
           items={[
             FrierenScriptPhoto,
@@ -148,7 +161,7 @@ export const ItineraryDay2 = () => {
           maxVisible={2}
           classNames={{
             root: 'grid-cols-2 md:w-3/4',
-            thumbnails: ['col-span-1 row-span-2', 'col-span-1', 'col-span-1'],
+            thumbnails: ['col-span-1 row-span-2'],
           }}
         />
       </PageSection>
@@ -193,9 +206,46 @@ export const ItineraryDay2 = () => {
 
       <PageSection>
         <MediaGrid
-          items={[FrierenCafeEntrancePhoto, FrierenEatPhoto]}
+          items={[FrierenCafeEntrancePhoto, FrierenCafeEatPhoto]}
           classNames={{
             root: 'grid-cols-2 md:w-3/4',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            HarryPotterTrainPhoto,
+            HarryPotterCastlePhoto,
+            HarryPotterCastleLightPhoto,
+            HarryPotterTownPhoto,
+            { type: 'video', src: 'day-2-harry-mandrake.mp4' },
+            { type: 'video', src: 'day-2-harry-hedwig.mp4' },
+          ]}
+          maxVisible={1}
+          classNames={{ root: 'flex' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[FrierenCafeCosplayPhoto, FrierenCafeWefiePhoto]}
+          classNames={{
+            root: 'grid-cols-10 lg:w-3/4',
+            thumbnails: ['col-span-3', 'col-span-7'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>Resident Evil Requiem: The Dive</PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[RamenShopPhoto, RamenSoupPhoto, RamenDryPhoto]}
+          classNames={{
+            root: 'grid-cols-9 md:w-3/5',
+            thumbnails: ['col-span-5 row-span-2', 'col-span-4', 'col-span-4'],
           }}
         />
       </PageSection>
