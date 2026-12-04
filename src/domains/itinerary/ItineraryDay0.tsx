@@ -49,7 +49,7 @@ export const ItineraryDay0 = () => {
       <PageSection>
         <MediaGrid
           items={[DeparturePhoto]}
-          classNames={{ root: 'sm:w-3/4 lg:w-3/5' }}
+          classNames={{ root: 'md:w-4/5 lg:w-3/5' }}
         />
       </PageSection>
 

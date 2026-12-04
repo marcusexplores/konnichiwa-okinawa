@@ -65,7 +65,7 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <MediaGrid items={[PlanePhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[PlanePhoto]} classNames={{ root: 'md:w-3/4' }} />
       </PageSection>
 
       <PageSection>
@@ -80,7 +80,7 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <MediaGrid items={[DaifukuPhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[DaifukuPhoto]} classNames={{ root: 'md:w-4/5' }} />
       </PageSection>
 
       <PageSection>
@@ -116,7 +116,7 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
-        <MediaGrid items={[HotelPhoto]} classNames={{ root: 'sm:w-3/4' }} />
+        <MediaGrid items={[HotelPhoto]} classNames={{ root: 'md:w-4/5' }} />
       </PageSection>
 
       <PageSection>
@@ -128,7 +128,7 @@ export const ItineraryDay1 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'grid-cols-7 lg:w-3/4',
+            root: 'grid-cols-7 lg:w-4/5',
             thumbnails: ['col-span-5', 'col-span-2'],
           }}
         />
@@ -154,7 +154,7 @@ export const ItineraryDay1 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'flex sm:w-3/4 lg:w-3/5',
+            root: 'flex md:w-4/5 lg:w-4/7',
           }}
         />
       </PageSection>
@@ -171,7 +171,7 @@ export const ItineraryDay1 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'flex sm:w-3/4 lg:w-1/2',
+            root: 'flex md:w-3/4 xl:w-1/2',
           }}
         />
       </PageSection>

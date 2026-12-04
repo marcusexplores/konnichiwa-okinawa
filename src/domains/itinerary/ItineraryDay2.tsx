@@ -139,7 +139,7 @@ export const ItineraryDay2 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'grid-cols-7 lg:w-3/4',
+            root: 'grid-cols-7 lg:w-4/5',
             thumbnails: ['col-span-2', 'col-span-5'],
           }}
         />
@@ -193,10 +193,7 @@ export const ItineraryDay2 = () => {
       </PageSection>
 
       <PageSection>
-        <MediaGrid
-          items={[ZoroPhoto]}
-          classNames={{ root: 'sm:w-3/4 lg:w-3/5' }}
-        />
+        <MediaGrid items={[ZoroPhoto]} classNames={{ root: 'md:w-4/5' }} />
       </PageSection>
 
       <PageSection>
@@ -208,7 +205,7 @@ export const ItineraryDay2 = () => {
         <MediaGrid
           items={[FrierenCafeEntrancePhoto, FrierenCafeEatPhoto]}
           classNames={{
-            root: 'grid-cols-2 md:w-3/4',
+            root: 'grid-cols-2 md:w-4/5',
           }}
         />
       </PageSection>
@@ -232,7 +229,7 @@ export const ItineraryDay2 = () => {
         <MediaGrid
           items={[FrierenCafeCosplayPhoto, FrierenCafeWefiePhoto]}
           classNames={{
-            root: 'grid-cols-10 lg:w-3/4',
+            root: 'grid-cols-10 lg:w-4/5',
             thumbnails: ['col-span-3', 'col-span-7'],
           }}
         />
