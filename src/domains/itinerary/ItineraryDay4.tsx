@@ -4,6 +4,8 @@ import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
+import BalconyPosePhoto from '@/public/photos/day-4-balcony-pose.webp';
+import BalconyViewPhoto from '@/public/photos/day-4-balcony-view.webp';
 import CanelePhoto from '@/public/photos/day-4-canele.webp';
 import CaneleStorePhoto from '@/public/photos/day-4-canele-store.webp';
 import JetstarPhoto from '@/public/photos/day-4-jetstar.webp';
@@ -19,6 +21,7 @@ import NahaMensorePhoto from '@/public/photos/day-4-naha-mensore.webp';
 import NahaFishTankPhoto from '@/public/photos/day-4-naha-tank.webp';
 import OsakaSukiyaPhoto from '@/public/photos/day-4-osaka-sukiya.webp';
 import OsakaTransitPhoto from '@/public/photos/day-4-osaka-transit.webp';
+import HotelRoomBalconyPhoto from '@/public/photos/day-4-room-balcony.webp';
 import HotelRoomBedPhoto from '@/public/photos/day-4-room-bed.webp';
 import HotelRoomEntrancePhoto from '@/public/photos/day-4-room-entrance.webp';
 import HotelRoomMirrorPhoto from '@/public/photos/day-4-room-mirror.webp';
@@ -143,6 +146,7 @@ export const ItineraryDay4 = () => {
         <MediaGrid
           items={[
             HotelRoomEntrancePhoto,
+            HotelRoomBalconyPhoto,
             HotelRoomTvPhoto,
             HotelRoomBedPhoto,
             HotelRoomPathMirrorPhoto,
@@ -155,6 +159,17 @@ export const ItineraryDay4 = () => {
           classNames={{
             root: 'grid-cols-5 md:w-5/7',
             thumbnails: ['col-span-2 row-span-2', 'col-span-3', 'col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[BalconyViewPhoto, BalconyPosePhoto]}
+          maxVisible={1}
+          classNames={{
+            root: 'grid-cols-10 md:w-4/5',
+            thumbnails: ['col-span-7', 'col-span-3'],
           }}
         />
       </PageSection>
