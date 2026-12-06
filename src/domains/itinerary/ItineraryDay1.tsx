@@ -171,7 +171,7 @@ export const ItineraryDay1 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'flex md:w-3/4 xl:w-1/2',
+            root: 'flex md:w-3/4 lg:w-4/7',
           }}
         />
       </PageSection>
