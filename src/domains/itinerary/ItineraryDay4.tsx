@@ -8,6 +8,9 @@ import BalconyPosePhoto from '@/public/photos/day-4-balcony-pose.webp';
 import BalconyViewPhoto from '@/public/photos/day-4-balcony-view.webp';
 import CanelePhoto from '@/public/photos/day-4-canele.webp';
 import CaneleStorePhoto from '@/public/photos/day-4-canele-store.webp';
+import ChinumanPhoto from '@/public/photos/day-4-chinuman.webp';
+import FoodDirectoryPhoto from '@/public/photos/day-4-food-directory.webp';
+import FoodMapPhoto from '@/public/photos/day-4-food-map.webp';
 import JetstarPhoto from '@/public/photos/day-4-jetstar.webp';
 import JetstarFoodPhoto from '@/public/photos/day-4-jetstar-food.webp';
 import JetstarMenuPhoto from '@/public/photos/day-4-jetstar-menu.webp';
@@ -30,10 +33,18 @@ import HotelRoomPathMirrorPhoto from '@/public/photos/day-4-room-path-mirror.web
 import HotelRoomShowerPhoto from '@/public/photos/day-4-room-shower.webp';
 import HotelRoomToiletPhoto from '@/public/photos/day-4-room-toilet.webp';
 import HotelRoomTvPhoto from '@/public/photos/day-4-room-tv.webp';
+import SensesPorkPhoto from '@/public/photos/day-4-senses-pork.webp';
+import SensesSalmonPhoto from '@/public/photos/day-4-senses-salmon.webp';
 import SheratonPhoto from '@/public/photos/day-4-sheraton.webp';
 import SheratonBackPhoto from '@/public/photos/day-4-sheraton-back.webp';
 import SheratonDrinkPhoto from '@/public/photos/day-4-sheraton-drink.webp';
 import SheratonEntrancePhoto from '@/public/photos/day-4-sheraton-entrance.webp';
+import SheratonNightPhoto from '@/public/photos/day-4-sheraton-night.webp';
+import StrollAnchorPhoto from '@/public/photos/day-4-stroll-anchor.webp';
+import StrollChapelPhoto from '@/public/photos/day-4-stroll-chapel.webp';
+import StrollGamePhoto from '@/public/photos/day-4-stroll-game.webp';
+import StrollSeaPhoto from '@/public/photos/day-4-stroll-sea.webp';
+import StrollSheratonPhoto from '@/public/photos/day-4-stroll-sheraton.webp';
 import TanukiPhoto from '@/public/photos/day-4-tanuki.webp';
 import TanukiSobaPhoto from '@/public/photos/day-4-tanuki-soba.webp';
 import TanukiUdonPhoto from '@/public/photos/day-4-tanuki-udon.webp';
@@ -171,6 +182,41 @@ export const ItineraryDay4 = () => {
             root: 'grid-cols-10 md:w-4/5',
             thumbnails: ['col-span-7', 'col-span-3'],
           }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            StrollSeaPhoto,
+            StrollSheratonPhoto,
+            StrollGamePhoto,
+            StrollChapelPhoto,
+            StrollAnchorPhoto,
+          ]}
+          maxVisible={2}
+          classNames={{ root: 'flex' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[FoodDirectoryPhoto, FoodMapPhoto, ChinumanPhoto]}
+          classNames={{ root: 'flex' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SensesSalmonPhoto, SensesPorkPhoto]}
+          classNames={{ root: 'flex' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SheratonNightPhoto]}
+          classNames={{ root: 'w-1/2 md:w-3/5' }}
         />
       </PageSection>
     </div>
