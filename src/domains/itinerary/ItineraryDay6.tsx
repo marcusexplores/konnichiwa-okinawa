@@ -20,7 +20,14 @@ import HeiwadoriAreaPhoto from '@/public/photos/day-6-heiwadori-area.webp';
 import HeiwadoriHibiscusPhoto from '@/public/photos/day-6-heiwadori-hibiscus.webp';
 import HeiwadoriMikuPhoto from '@/public/photos/day-6-heiwadori-miku.webp';
 import HeiwadoriStreetPhoto from '@/public/photos/day-6-heiwadori-street.webp';
+import IejimaPhoto from '@/public/photos/day-6-iejima.webp';
+import IejimaFoodPhoto from '@/public/photos/day-6-iejima-food.webp';
 import InvoicePhoto from '@/public/photos/day-6-invoice.webp';
+import KatsuoPhoto from '@/public/photos/day-6-katsuo.webp';
+import KatsuoChickenPhoto from '@/public/photos/day-6-katsuo-chicken.webp';
+import OkashigotenPhoto from '@/public/photos/day-6-okashigoten.webp';
+import OkashigotenBagPhoto from '@/public/photos/day-6-okashigoten-bag.webp';
+import OkashigotenTartPhoto from '@/public/photos/day-6-okashigoten-tart.webp';
 import Round1Photo from '@/public/photos/day-6-round1.webp';
 import Round1Interior1Photo from '@/public/photos/day-6-round1-interior-1.webp';
 import Round1Interior2Photo from '@/public/photos/day-6-round1-interior-2.webp';
@@ -35,6 +42,8 @@ import ToyokoTvPhoto from '@/public/photos/day-6-toyoko-tv.webp';
 import TsuboyaBuildingPhoto from '@/public/photos/day-6-tsuboya-building.jpg';
 import TsuboyaMapPhoto from '@/public/photos/day-6-tsuboya-map.webp';
 import TsuboyaStreetPhoto from '@/public/photos/day-6-tsuboya-street.webp';
+import YukishioPhoto from '@/public/photos/day-6-yukishio.webp';
+import YukishioIcecreamPhoto from '@/public/photos/day-6-yukishio-icecream.webp';
 
 export const ItineraryDay6 = () => {
   return (
@@ -157,6 +166,46 @@ export const ItineraryDay6 = () => {
           items={[ToyokoJuicePhoto, ToyokoAlcoholPhoto]}
           classNames={{
             root: 'flex md:w-3/4 lg:w-4/7',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[IejimaPhoto, IejimaFoodPhoto]}
+          classNames={{
+            root: 'grid-cols-4 md:w-4/5',
+            thumbnails: ['col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[YukishioPhoto, YukishioIcecreamPhoto]}
+          classNames={{
+            root: 'grid-cols-4 md:w-4/5',
+            thumbnails: ['col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[OkashigotenPhoto, OkashigotenTartPhoto, OkashigotenBagPhoto]}
+          classNames={{
+            root: 'grid-cols-14 md:w-6/7',
+            thumbnails: ['col-span-8', 'col-span-3', 'col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[KatsuoPhoto, KatsuoChickenPhoto]}
+          classNames={{
+            root: 'grid-cols-4 md:w-7/9',
+            thumbnails: ['col-span-3'],
           }}
         />
       </PageSection>
