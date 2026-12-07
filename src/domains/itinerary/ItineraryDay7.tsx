@@ -12,6 +12,19 @@ import BreakfastSoupPhoto from '@/public/photos/day-7-breakfast-soup.webp';
 import BreakfastTofuPhoto from '@/public/photos/day-7-breakfast-tofu.webp';
 import KlookBusPhoto from '@/public/photos/day-7-klook-bus.webp';
 import KlookMeetupPhoto from '@/public/photos/day-7-klook-meet.webp';
+import KouriPhoto from '@/public/photos/day-7-kouri.webp';
+import KouriBridgePhoto from '@/public/photos/day-7-kouri-bridge.webp';
+import ChuratenPhoto from '@/public/photos/day-7-kouri-churaten.webp';
+import ChuratenDonutPhoto from '@/public/photos/day-7-kouri-churaten-donut.webp';
+import ChuratenDonutMixPhoto from '@/public/photos/day-7-kouri-churaten-donut-mix.webp';
+import KouriCoralPhoto from '@/public/photos/day-7-kouri-coral.webp';
+import KourDiningPhoto from '@/public/photos/day-7-kouri-dining.webp';
+import KouriRopePhoto from '@/public/photos/day-7-kouri-rope.webp';
+import KouriSandPhoto from '@/public/photos/day-7-kouri-sand.webp';
+import KouriSideBeachPhoto from '@/public/photos/day-7-kouri-side-beach.webp';
+import KouriSideGrassPhoto from '@/public/photos/day-7-kouri-side-grass.webp';
+import KouriToiletPhoto from '@/public/photos/day-7-kouri-toilet.webp';
+import KouriWefiePhoto from '@/public/photos/day-7-kouri-wefie.webp';
 import ManzamoPhoto from '@/public/photos/day-7-manzamo.webp';
 import ManzamoCardPhoto from '@/public/photos/day-7-manzamo-card.webp';
 import ManzamoCheckinPhoto from '@/public/photos/day-7-manzamo-checkin.webp';
@@ -66,7 +79,10 @@ export const ItineraryDay7 = () => {
       <PageSection>
         <MediaGrid
           items={[ManzamoEntrancePhoto, ManzamoInteriorPhoto, ManzamoShopPhoto]}
-          classNames={{ root: 'flex' }}
+          classNames={{
+            root: 'grid-cols-2 md:w-7/10 lg:flex lg:w-full',
+            thumbnails: ['col-span-2'],
+          }}
         />
       </PageSection>
 
@@ -100,9 +116,62 @@ export const ItineraryDay7 = () => {
         <MediaGrid
           items={[ManzamoCheckinPhoto, ManzamoCheckoutPhoto, ManzamoCardPhoto]}
           classNames={{
-            root: 'grid-cols-2 md:w-3/5',
+            root: 'grid-cols-2 md:w-7/10',
             thumbnails: ['col-span-1', 'row-start-2', 'row-span-2'],
           }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            KouriToiletPhoto,
+            KouriPhoto,
+            KouriSandPhoto,
+            KouriWefiePhoto,
+            KouriBridgePhoto,
+            KouriRopePhoto,
+            KouriCoralPhoto,
+          ]}
+          maxVisible={4}
+          classNames={{
+            root: 'grid-cols-11 md:w-4/5',
+            thumbnails: [
+              'col-span-4',
+              'col-span-4',
+              'col-span-3 row-span-2',
+              'col-span-4',
+              'col-span-4',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            KourDiningPhoto,
+            ChuratenPhoto,
+            ChuratenDonutPhoto,
+            ChuratenDonutMixPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-19',
+            thumbnails: [
+              'col-span-10 row-span-2',
+              'col-span-4 row-span-2',
+              'col-span-5',
+              'col-span-5',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[KouriSideBeachPhoto, KouriSideGrassPhoto]}
+          maxVisible={1}
+          classNames={{ root: 'flex' }}
         />
       </PageSection>
     </div>
