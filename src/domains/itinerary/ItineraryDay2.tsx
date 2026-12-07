@@ -20,7 +20,7 @@ import FrierenStreetPhoto from '@/public/photos/day-2-frieren-street.webp';
 import HarryPotterCastlePhoto from '@/public/photos/day-2-harry-castle.webp';
 import HarryPotterCastleLightPhoto from '@/public/photos/day-2-harry-castle-light.webp';
 import HarryPotterTownPhoto from '@/public/photos/day-2-harry-town.webp';
-import HarryPotterTrainPhoto from '@/public/photos/day-2-harry-train.jpg';
+import HarryPotterTrainPhoto from '@/public/photos/day-2-harry-train.webp';
 import HotdogPhoto from '@/public/photos/day-2-hotdog.webp';
 import MinionPhoto from '@/public/photos/day-2-minion.webp';
 import MinionEntrancePhoto from '@/public/photos/day-2-minion-entrance.webp';

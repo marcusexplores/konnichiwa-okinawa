@@ -39,7 +39,7 @@ import ToyokoFrontPhoto from '@/public/photos/day-6-toyoko-front.webp';
 import ToyokoJuicePhoto from '@/public/photos/day-6-toyoko-juice.webp';
 import ToyokoToiletPhoto from '@/public/photos/day-6-toyoko-toilet.webp';
 import ToyokoTvPhoto from '@/public/photos/day-6-toyoko-tv.webp';
-import TsuboyaBuildingPhoto from '@/public/photos/day-6-tsuboya-building.jpg';
+import TsuboyaBuildingPhoto from '@/public/photos/day-6-tsuboya-building.webp';
 import TsuboyaMapPhoto from '@/public/photos/day-6-tsuboya-map.webp';
 import TsuboyaStreetPhoto from '@/public/photos/day-6-tsuboya-street.webp';
 import YukishioPhoto from '@/public/photos/day-6-yukishio.webp';
