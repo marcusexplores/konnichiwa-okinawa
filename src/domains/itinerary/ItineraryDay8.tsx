@@ -13,6 +13,17 @@ import JungliaEntrancePhoto from '@/public/photos/day-8-junglia-entrance.webp';
 import JungliaLiftPhoto from '@/public/photos/day-8-junglia-lift.webp';
 import JungliaPanoramaPhoto from '@/public/photos/day-8-junglia-panorama.webp';
 import JungliaStaircasePhoto from '@/public/photos/day-8-junglia-staircaase.webp';
+import SafariAnkylosaurusPhoto from '@/public/photos/day-8-safari-ankylosaurus.webp';
+import SafariBrachiosaurusPhoto from '@/public/photos/day-8-safari-brachiosaurus.webp';
+import SafariBrachiosaurusMiniPhoto from '@/public/photos/day-8-safari-brachiosaurus-mini.webp';
+import SafariRidePhoto from '@/public/photos/day-8-safari-ride.webp';
+import SafariWefiePhoto from '@/public/photos/day-8-safari-ride-wefie.webp';
+import SafariSignboardPhoto from '@/public/photos/day-8-safari-signboard.webp';
+import SafariStegosaurusPhoto from '@/public/photos/day-8-safari-stegosaurus.webp';
+import SafariTrexFrontPhoto from '@/public/photos/day-8-safari-trex-front.webp';
+import SafariTrexSidePhoto from '@/public/photos/day-8-safari-trex-side.webp';
+import SafariTrexWefiePhoto from '@/public/photos/day-8-safari-trex-wefie.webp';
+import SafariTruckPhoto from '@/public/photos/day-8-safari-truck.webp';
 
 export const ItineraryDay8 = () => {
   return (
@@ -64,6 +75,62 @@ export const ItineraryDay8 = () => {
         <MediaGrid
           items={[JungliaBalloonPhoto]}
           classNames={{ root: 'w-1/2 sm:w-1/3' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SafariSignboardPhoto,
+            SafariTruckPhoto,
+            SafariWefiePhoto,
+            SafariRidePhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-20 md:w-6/7',
+            thumbnails: [
+              'col-span-8',
+              'col-span-8 row-start-2',
+              'col-span-7 row-span-2',
+              'col-span-5 row-span-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SafariAnkylosaurusPhoto,
+            SafariStegosaurusPhoto,
+            SafariBrachiosaurusMiniPhoto,
+          ]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SafariBrachiosaurusPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SafariTrexWefiePhoto,
+            SafariTrexSidePhoto,
+            SafariTrexFrontPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-15 md:w-6/7',
+            thumbnails: ['col-span-9 row-span-2', 'col-span-6', 'col-span-6'],
+          }}
         />
       </PageSection>
     </div>
