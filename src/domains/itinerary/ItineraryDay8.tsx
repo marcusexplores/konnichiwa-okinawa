@@ -6,6 +6,10 @@ import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
 import BreakfastFood1Photo from '@/public/photos/day-8-breakfast-food-1.webp';
 import BreakfastFood2Photo from '@/public/photos/day-8-breakfast-food-2.webp';
+import FindDinoPhoto from '@/public/photos/day-8-find-dino.webp';
+import FindDinoListPhoto from '@/public/photos/day-8-find-dino-list.webp';
+import FindDinoMapPhoto from '@/public/photos/day-8-find-dino-map.webp';
+import FindDinoQueuePhoto from '@/public/photos/day-8-find-dino-queue.webp';
 import JungliaBalloonPhoto from '@/public/photos/day-8-junglia-balloon.webp';
 import JungliaBusPhoto from '@/public/photos/day-8-junglia-bus.webp';
 import JungliaCarparkPhoto from '@/public/photos/day-8-junglia-carpark.webp';
@@ -16,6 +20,8 @@ import JungliaStaircasePhoto from '@/public/photos/day-8-junglia-staircaase.webp
 import SafariAnkylosaurusPhoto from '@/public/photos/day-8-safari-ankylosaurus.webp';
 import SafariBrachiosaurusPhoto from '@/public/photos/day-8-safari-brachiosaurus.webp';
 import SafariBrachiosaurusMiniPhoto from '@/public/photos/day-8-safari-brachiosaurus-mini.webp';
+import SafariFoodPhoto from '@/public/photos/day-8-safari-food.webp';
+import SafariFoodTruckPhoto from '@/public/photos/day-8-safari-food-truck.webp';
 import SafariRidePhoto from '@/public/photos/day-8-safari-ride.webp';
 import SafariWefiePhoto from '@/public/photos/day-8-safari-ride-wefie.webp';
 import SafariSignboardPhoto from '@/public/photos/day-8-safari-signboard.webp';
@@ -130,6 +136,36 @@ export const ItineraryDay8 = () => {
           classNames={{
             root: 'grid-cols-15 md:w-6/7',
             thumbnails: ['col-span-9 row-span-2', 'col-span-6', 'col-span-6'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SafariFoodTruckPhoto, SafariFoodPhoto]}
+          classNames={{
+            root: 'grid-cols-10 md:w-6/7',
+            thumbnails: ['col-span-7', 'col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            FindDinoPhoto,
+            FindDinoQueuePhoto,
+            FindDinoListPhoto,
+            FindDinoMapPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-17',
+            thumbnails: [
+              'col-span-5',
+              'col-span-5 row-start-2',
+              'col-span-3 row-span-2',
+              'col-span-9 row-span-2',
+            ],
           }}
         />
       </PageSection>
