@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Gift",
+    "amount": 994.29
+  },
+  {
+    "name": "Personal",
+    "amount": 501.58
+  },
+  {
+    "name": "Family Mart",
+    "amount": 12.92
+  },
+  {
+    "name": "Public Bath",
+    "amount": 32.13
+  },
+  {
+    "name": "Locker (missing coin deposit)",
+    "amount": 0.83
+  },
+  {
+    "name": "Locker (Kansai Cycling - Hobby Cycle)",
+    "amount": 1.65
+  }
+]
