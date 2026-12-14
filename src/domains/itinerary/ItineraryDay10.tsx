@@ -27,6 +27,10 @@ import MibaruBoatWefiePhoto from '@/public/photos/day-10-mibaru-boat-wefie.webp'
 import MibaruOkinawaPhoto from '@/public/photos/day-10-mibaru-okinawa.webp';
 import MibaruOkinawaTogetherPhoto from '@/public/photos/day-10-mibaru-okinawa-together.webp';
 import MibaruRockPhoto from '@/public/photos/day-10-mibaru-rock.webp';
+import WorldEntrancePhoto from '@/public/photos/day-10-world-entrance.webp';
+import WorldMapPhoto from '@/public/photos/day-10-world-map.webp';
+import WorldShisaPhoto from '@/public/photos/day-10-world-shisa.webp';
+import WorldWelcomePhoto from '@/public/photos/day-10-world-welcome.webp';
 
 export const ItineraryDay10 = () => {
   return (
@@ -140,6 +144,26 @@ export const ItineraryDay10 = () => {
           classNames={{
             root: 'grid-cols-13',
             thumbnails: ['col-span-3', 'col-span-7', 'col-span-3'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            WorldWelcomePhoto,
+            WorldEntrancePhoto,
+            WorldShisaPhoto,
+            WorldMapPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-13 md:w-4/5',
+            thumbnails: [
+              'col-span-7 row-span-2',
+              'col-span-7 row-span-2 row-start-3',
+              'col-span-6 row-span-3',
+              'col-span-6',
+            ],
           }}
         />
       </PageSection>
