@@ -126,6 +126,23 @@ export const ItineraryDay10 = () => {
           }}
         />
       </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            MibaruBoatInteriorPhoto,
+            MibaruBoatWefiePhoto,
+            { type: 'video', src: 'day-10-mibaru-fish.mp4' },
+            { type: 'video', src: 'day-10-mibaru-turtle.mp4' },
+            { type: 'video', src: 'day-10-mibaru-depth.mp4' },
+          ]}
+          maxVisible={2}
+          classNames={{
+            root: 'grid-cols-13',
+            thumbnails: ['col-span-3', 'col-span-7', 'col-span-3'],
+          }}
+        />
+      </PageSection>
     </div>
   );
 };
