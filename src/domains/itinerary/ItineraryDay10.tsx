@@ -55,6 +55,14 @@ import ChinenStonePhoto from '@/public/photos/day-10-chinen-stone.webp';
 import ChinenStrongPhoto from '@/public/photos/day-10-chinen-strong.webp';
 import ChinenTopviewPhoto from '@/public/photos/day-10-chinen-topview.webp';
 import ChinenWaterPhoto from '@/public/photos/day-10-chinen-water.webp';
+import ItomanPhoto from '@/public/photos/day-10-itoman.webp';
+import ItomanFoodcourtPhoto from '@/public/photos/day-10-itoman-foodcourt.webp';
+import ItomanMarket1Photo from '@/public/photos/day-10-itoman-market-1.webp';
+import ItomanMarket2Photo from '@/public/photos/day-10-itoman-market-2.webp';
+import ItomanOsakanayaPhoto from '@/public/photos/day-10-itoman-osakanaya.webp';
+import ItomanOsakanayaSalmonPhoto from '@/public/photos/day-10-itoman-osakanaya-salmon.webp';
+import ItomanRamenPhoto from '@/public/photos/day-10-itoman-ramen.webp';
+import ItomanShopPhoto from '@/public/photos/day-10-itoman-shop.webp';
 import MibaruBeachPhoto from '@/public/photos/day-10-mibaru-beach.webp';
 import MibaruBoatPhoto from '@/public/photos/day-10-mibaru-boat.webp';
 import MibaruBoatInteriorPhoto from '@/public/photos/day-10-mibaru-boat-interior.webp';
@@ -79,6 +87,10 @@ import MuseumUmbrellaPhoto from '@/public/photos/day-10-museum-umbrella.webp';
 import OrchardEntrancePhoto from '@/public/photos/day-10-orchard-entrance.webp';
 import OrchardPineapplePhoto from '@/public/photos/day-10-orchard-pineapple.webp';
 import OrchardVanillaPhoto from '@/public/photos/day-10-orchard-vanilla.webp';
+import SenagaPhoto from '@/public/photos/day-10-senaga.webp';
+import SenagaStairsPhoto from '@/public/photos/day-10-senaga-stairs.webp';
+import ShiawasePancakePhoto from '@/public/photos/day-10-shiawase-pancake.webp';
+import ShiawaseShopPhoto from '@/public/photos/day-10-shiawase-shop.webp';
 import SoraDogPhoto from '@/public/photos/day-10-sora-dog.webp';
 import SoraNotePhoto from '@/public/photos/day-10-sora-note.webp';
 import WorldEntrancePhoto from '@/public/photos/day-10-world-entrance.webp';
@@ -410,6 +422,65 @@ export const ItineraryDay10 = () => {
             MuseumCrabPhoto,
           ]}
           maxVisible={1}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[ItomanPhoto, ItomanFoodcourtPhoto, ItomanRamenPhoto]}
+          classNames={{
+            root: 'grid-cols-13',
+            thumbnails: [
+              'col-span-9 row-span-3',
+              'col-span-4',
+              'col-span-4 row-span-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[ItomanShopPhoto, ItomanMarket1Photo, ItomanMarket2Photo]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            ItomanOsakanayaPhoto,
+            ItomanOsakanayaSalmonPhoto,
+            { type: 'video', src: 'day-10-itoman-osakanaya.mp4' },
+          ]}
+          classNames={{
+            root: 'grid-cols-5 md:w-7/10',
+            thumbnails: [
+              'col-span-3',
+              'col-span-3 row-start-2',
+              'col-span-2 row-span-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SenagaPhoto, SenagaStairsPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[ShiawaseShopPhoto, ShiawasePancakePhoto]}
           classNames={{
             root: 'flex',
           }}
