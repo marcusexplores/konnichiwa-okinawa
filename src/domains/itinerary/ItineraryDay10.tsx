@@ -4,8 +4,43 @@ import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
+import BlueSealPhoto from '@/public/photos/day-10-blue-seal.webp';
+import BlueSealIcecreamPhoto from '@/public/photos/day-10-blue-seal-icecream.webp';
 import BreakfastFood1Photo from '@/public/photos/day-10-breakfast-food-1.webp';
 import BreakfastFood2Photo from '@/public/photos/day-10-breakfast-food-2.webp';
+import BreweryPhoto from '@/public/photos/day-10-brewery.webp';
+import BreweryExtractionPhoto from '@/public/photos/day-10-brewery-extraction.webp';
+import BrewerySnakePhoto from '@/public/photos/day-10-brewery-snake.webp';
+import CaveAnimalCrabPhoto from '@/public/photos/day-10-cave-animal-crab.webp';
+import CaveAnimalDuskyPhoto from '@/public/photos/day-10-cave-animal-dusky.webp';
+import CaveAnimalEelPhoto from '@/public/photos/day-10-cave-animal-eel.webp';
+import CaveAnimalFlagtailPhoto from '@/public/photos/day-10-cave-animal-flagtail.webp';
+import CaveAnimalPrawnPhoto from '@/public/photos/day-10-cave-animal-prawn.webp';
+import CaveBoardPhoto from '@/public/photos/day-10-cave-board.webp';
+import CaveBuddhaPhoto from '@/public/photos/day-10-cave-buddha.webp';
+import CaveCaptureBoatPhoto from '@/public/photos/day-10-cave-capture-boat.webp';
+import CaveCaptureNewsPhoto from '@/public/photos/day-10-cave-capture-news.webp';
+import CaveCapturePosePhoto from '@/public/photos/day-10-cave-capture-pose.webp';
+import CaveCaptureSmilePhoto from '@/public/photos/day-10-cave-capture-smile.webp';
+import CaveDescendPhoto from '@/public/photos/day-10-cave-descend.webp';
+import CaveEntrancePhoto from '@/public/photos/day-10-cave-entrance.webp';
+import CaveExitEscalatorPhoto from '@/public/photos/day-10-cave-exit-escalator.webp';
+import CaveExitWefiePhoto from '@/public/photos/day-10-cave-exit-wefie.webp';
+import CaveKingPhoto from '@/public/photos/day-10-cave-king.webp';
+import CaveMapPhoto from '@/public/photos/day-10-cave-map.webp';
+import CaveNameRockPhoto from '@/public/photos/day-10-cave-name-rock.webp';
+import CaveNameWallPhoto from '@/public/photos/day-10-cave-name-wall.webp';
+import CaveSciencePhoto from '@/public/photos/day-10-cave-science.webp';
+import CaveSilverPhoto from '@/public/photos/day-10-cave-silver.webp';
+import CaveSpringPhoto from '@/public/photos/day-10-cave-spring.webp';
+import CaveStairsPhoto from '@/public/photos/day-10-cave-stairs.webp';
+import CaveStalactitesPhoto from '@/public/photos/day-10-cave-stalactites.webp';
+import CaveStalagmitesPhoto from '@/public/photos/day-10-cave-stalagmites.webp';
+import CaveStrawPhoto from '@/public/photos/day-10-cave-straw.webp';
+import CaveTreePhoto from '@/public/photos/day-10-cave-tree.webp';
+import CaveWalkwayPhoto from '@/public/photos/day-10-cave-walkway.webp';
+import CaveWaterPhoto from '@/public/photos/day-10-cave-water.webp';
+import CaveWaterfallPhoto from '@/public/photos/day-10-cave-waterfall.webp';
 import ChinenBackBenchPhoto from '@/public/photos/day-10-chinen-back-bench.webp';
 import ChinenBackSeaPhoto from '@/public/photos/day-10-chinen-back-sea.webp';
 import ChinenFlowerPhoto from '@/public/photos/day-10-chinen-flower.webp';
@@ -27,9 +62,33 @@ import MibaruBoatWefiePhoto from '@/public/photos/day-10-mibaru-boat-wefie.webp'
 import MibaruOkinawaPhoto from '@/public/photos/day-10-mibaru-okinawa.webp';
 import MibaruOkinawaTogetherPhoto from '@/public/photos/day-10-mibaru-okinawa-together.webp';
 import MibaruRockPhoto from '@/public/photos/day-10-mibaru-rock.webp';
+import MuseumPhoto from '@/public/photos/day-10-museum.webp';
+import MuseumAnacondaPhoto from '@/public/photos/day-10-museum-anaconda.webp';
+import MuseumAttackPhoto from '@/public/photos/day-10-museum-attack.webp';
+import MuseumBatPhoto from '@/public/photos/day-10-museum-bat.webp';
+import MuseumCrabPhoto from '@/public/photos/day-10-museum-crab.webp';
+import MuseumFloatAreaPhoto from '@/public/photos/day-10-museum-float.webp';
+import MuseumGlassPhoto from '@/public/photos/day-10-museum-glass.webp';
+import MuseumHabuPhoto from '@/public/photos/day-10-museum-habu.webp';
+import MuseumMongoosePhoto from '@/public/photos/day-10-museum-mongoose.webp';
+import MuseumPythonPhoto from '@/public/photos/day-10-museum-python.webp';
+import MuseumRockPhoto from '@/public/photos/day-10-museum-rock.webp';
+import MuseumTortoisePhoto from '@/public/photos/day-10-museum-tortoise.webp';
+import MuseumTurtlePhoto from '@/public/photos/day-10-museum-turtle.webp';
+import MuseumUmbrellaPhoto from '@/public/photos/day-10-museum-umbrella.webp';
+import OrchardEntrancePhoto from '@/public/photos/day-10-orchard-entrance.webp';
+import OrchardPineapplePhoto from '@/public/photos/day-10-orchard-pineapple.webp';
+import OrchardVanillaPhoto from '@/public/photos/day-10-orchard-vanilla.webp';
+import SoraDogPhoto from '@/public/photos/day-10-sora-dog.webp';
+import SoraNotePhoto from '@/public/photos/day-10-sora-note.webp';
 import WorldEntrancePhoto from '@/public/photos/day-10-world-entrance.webp';
 import WorldMapPhoto from '@/public/photos/day-10-world-map.webp';
 import WorldShisaPhoto from '@/public/photos/day-10-world-shisa.webp';
+import WorldShopPhoto from '@/public/photos/day-10-world-shop.webp';
+import WorldShowPhoto from '@/public/photos/day-10-world-show.webp';
+import WorldStatuePhoto from '@/public/photos/day-10-world-statue.webp';
+import WorldStatueInfoPhoto from '@/public/photos/day-10-world-statue-info.webp';
+import WorldTownPhoto from '@/public/photos/day-10-world-town.webp';
 import WorldWelcomePhoto from '@/public/photos/day-10-world-welcome.webp';
 
 export const ItineraryDay10 = () => {
@@ -164,6 +223,195 @@ export const ItineraryDay10 = () => {
               'col-span-6 row-span-3',
               'col-span-6',
             ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            CaveMapPhoto,
+            CaveNameRockPhoto,
+            CaveNameWallPhoto,
+            CaveEntrancePhoto,
+            CaveBoardPhoto,
+            CaveStairsPhoto,
+            CaveStalagmitesPhoto,
+            CaveWalkwayPhoto,
+            CaveKingPhoto,
+            CaveSilverPhoto,
+            CaveBuddhaPhoto,
+            CaveDescendPhoto,
+            CaveStalactitesPhoto,
+            CaveSciencePhoto,
+          ]}
+          maxVisible={5}
+          classNames={{
+            root: 'grid-cols-11 md:w-4/5',
+            thumbnails: [
+              'col-span-5 row-span-3',
+              'col-span-5 row-span-4 row-start-4',
+              'col-span-3 row-span-7',
+              'col-span-3 row-span-2',
+              'col-span-3 row-span-3',
+              'col-span-3 row-span-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            CaveWaterfallPhoto,
+            CaveSpringPhoto,
+            CaveStrawPhoto,
+            { type: 'video', src: 'day-10-cave-drip.mp4' },
+            CaveTreePhoto,
+            CaveWaterPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-3',
+            thumbnails: [
+              'col-span-1',
+              'row-start-2',
+              'col-span-1',
+              'row-start-2',
+              'col-span-1',
+              'row-start-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            CaveAnimalEelPhoto,
+            CaveAnimalCrabPhoto,
+            CaveAnimalFlagtailPhoto,
+            CaveAnimalDuskyPhoto,
+            CaveAnimalPrawnPhoto,
+          ]}
+          maxVisible={2}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            CaveCaptureBoatPhoto,
+            CaveCaptureNewsPhoto,
+            CaveCapturePosePhoto,
+            CaveCaptureSmilePhoto,
+          ]}
+          maxVisible={2}
+          classNames={{
+            root: 'grid-cols-15',
+            thumbnails: ['col-span-7', 'col-span-4', 'col-span-4'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[CaveExitEscalatorPhoto, CaveExitWefiePhoto]}
+          classNames={{
+            root: 'grid-cols-10 md:w-7/10',
+            thumbnails: ['col-span-3', 'col-span-7'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            OrchardEntrancePhoto,
+            OrchardVanillaPhoto,
+            OrchardPineapplePhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-11 md:w-7/10',
+            thumbnails: [
+              'col-span-7',
+              'col-span-7 row-start-2',
+              'col-span-4 row-span-2',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[WorldShopPhoto, BlueSealPhoto, BlueSealIcecreamPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[WorldTownPhoto, SoraDogPhoto, SoraNotePhoto]}
+          classNames={{
+            root: 'grid-cols-21',
+            thumbnails: ['col-span-12', 'col-span-4', 'col-span-5'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[BreweryPhoto, BrewerySnakePhoto, BreweryExtractionPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[WorldShowPhoto]}
+          classNames={{ root: 'md:w-7/10' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[WorldStatuePhoto, WorldStatueInfoPhoto]}
+          classNames={{
+            root: 'grid-cols-15 md:w-7/10',
+            thumbnails: ['col-span-4', 'col-span-11'],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            MuseumPhoto,
+            { type: 'video', src: 'day-10-museum-snake.mp4' },
+            MuseumGlassPhoto,
+            { type: 'video', src: 'day-10-museum-machine.mp4' },
+            MuseumAttackPhoto,
+            MuseumRockPhoto,
+            MuseumBatPhoto,
+            MuseumHabuPhoto,
+            MuseumAnacondaPhoto,
+            MuseumPythonPhoto,
+            MuseumTurtlePhoto,
+            MuseumMongoosePhoto,
+            MuseumTortoisePhoto,
+            MuseumFloatAreaPhoto,
+            MuseumUmbrellaPhoto,
+            MuseumCrabPhoto,
+          ]}
+          maxVisible={1}
+          classNames={{
+            root: 'flex',
           }}
         />
       </PageSection>
