@@ -4,6 +4,11 @@ import { MediaGrid } from '@/src/common/components/media';
 import { PAGE_SECTION_TYPE, PageSection } from '@/src/common/components/page';
 import { ItineraryDayBanner } from './components/ItineraryDayBanner';
 import BackgroundImage from '@/public/images/day-wind-landscape.jpg';
+import AshibinaaPhoto from '@/public/photos/day-10-ashibinaa.webp';
+import AshibinaaAbcMartPhoto from '@/public/photos/day-10-ashibinaa-abc.webp';
+import AshibinaaSpacePhoto from '@/public/photos/day-10-ashibinaa-space.webp';
+import AshibinaaTentPhoto from '@/public/photos/day-10-ashibinaa-tent.webp';
+import AshibinaaTopPhoto from '@/public/photos/day-10-ashibinaa-top.webp';
 import BlueSealPhoto from '@/public/photos/day-10-blue-seal.webp';
 import BlueSealIcecreamPhoto from '@/public/photos/day-10-blue-seal-icecream.webp';
 import BreakfastFood1Photo from '@/public/photos/day-10-breakfast-food-1.webp';
@@ -55,6 +60,7 @@ import ChinenStonePhoto from '@/public/photos/day-10-chinen-stone.webp';
 import ChinenStrongPhoto from '@/public/photos/day-10-chinen-strong.webp';
 import ChinenTopviewPhoto from '@/public/photos/day-10-chinen-topview.webp';
 import ChinenWaterPhoto from '@/public/photos/day-10-chinen-water.webp';
+import IiasPhoto from '@/public/photos/day-10-iias.webp';
 import ItomanPhoto from '@/public/photos/day-10-itoman.webp';
 import ItomanFoodcourtPhoto from '@/public/photos/day-10-itoman-foodcourt.webp';
 import ItomanMarket1Photo from '@/public/photos/day-10-itoman-market-1.webp';
@@ -88,11 +94,41 @@ import OrchardEntrancePhoto from '@/public/photos/day-10-orchard-entrance.webp';
 import OrchardPineapplePhoto from '@/public/photos/day-10-orchard-pineapple.webp';
 import OrchardVanillaPhoto from '@/public/photos/day-10-orchard-vanilla.webp';
 import SenagaPhoto from '@/public/photos/day-10-senaga.webp';
+import SenagaAmpersandPhoto from '@/public/photos/day-10-senaga-ampersand.webp';
+import SenagaCarPhoto from '@/public/photos/day-10-senaga-car.webp';
+import SenagaCompassPhoto from '@/public/photos/day-10-senaga-compass.webp';
+import SenagaEatPhoto from '@/public/photos/day-10-senaga-eat.webp';
+import SenagaHeartPhoto from '@/public/photos/day-10-senaga-heart.webp';
+import SenagaPineapplePhoto from '@/public/photos/day-10-senaga-pineapple.webp';
+import SenagaPlaneAnaPhoto from '@/public/photos/day-10-senaga-plane-ana.webp';
+import SenagaPlaneGrassPhoto from '@/public/photos/day-10-senaga-plane-grass.webp';
+import SenagaPlanePeachPhoto from '@/public/photos/day-10-senaga-plane-peach.webp';
+import SenagaPlaneSeaPhoto from '@/public/photos/day-10-senaga-plane-sea.webp';
+import SenagaRockPhoto from '@/public/photos/day-10-senaga-rock.webp';
 import SenagaStairsPhoto from '@/public/photos/day-10-senaga-stairs.webp';
+import SenagaTerracePhoto from '@/public/photos/day-10-senaga-terrace.webp';
+import SenagaWallPhoto from '@/public/photos/day-10-senaga-wall.webp';
 import ShiawasePancakePhoto from '@/public/photos/day-10-shiawase-pancake.webp';
 import ShiawaseShopPhoto from '@/public/photos/day-10-shiawase-shop.webp';
 import SoraDogPhoto from '@/public/photos/day-10-sora-dog.webp';
 import SoraNotePhoto from '@/public/photos/day-10-sora-note.webp';
+import SushiroPhoto from '@/public/photos/day-10-sushiro.webp';
+import SushiroBasilPhoto from '@/public/photos/day-10-sushiro-basil.webp';
+import SushiroCroquettePhoto from '@/public/photos/day-10-sushiro-croquette.webp';
+import SushiroEelAvocadoPhoto from '@/public/photos/day-10-sushiro-eel-avocado.webp';
+import SushiroEelMayoPhoto from '@/public/photos/day-10-sushiro-eel-mayo.webp';
+import SushiroEggPhoto from '@/public/photos/day-10-sushiro-egg.webp';
+import SushiroFriesPhoto from '@/public/photos/day-10-sushiro-fries.webp';
+import SushiroInariPhoto from '@/public/photos/day-10-sushiro-inari.webp';
+import SushiroOysterPhoto from '@/public/photos/day-10-sushiro-oyster.webp';
+import SushiroOysterFriedPhoto from '@/public/photos/day-10-sushiro-oyster-fried.webp';
+import SushiroSalmonPhoto from '@/public/photos/day-10-sushiro-salmon.webp';
+import SushiroScallopPhoto from '@/public/photos/day-10-sushiro-scallop.webp';
+import SushiroTunaPhoto from '@/public/photos/day-10-sushiro-tuna.webp';
+import UmikajiPhoto from '@/public/photos/day-10-umikaji.webp';
+import UmikajiHealthPhoto from '@/public/photos/day-10-umikaji-health.webp';
+import UmikajiTerraccePhoto from '@/public/photos/day-10-umikaji-terrace.webp';
+import UmikajiTogetherPhoto from '@/public/photos/day-10-umikaji-together.webp';
 import WorldEntrancePhoto from '@/public/photos/day-10-world-entrance.webp';
 import WorldMapPhoto from '@/public/photos/day-10-world-map.webp';
 import WorldShisaPhoto from '@/public/photos/day-10-world-shisa.webp';
@@ -483,6 +519,132 @@ export const ItineraryDay10 = () => {
           items={[ShiawaseShopPhoto, ShiawasePancakePhoto]}
           classNames={{
             root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SenagaCarPhoto, SenagaEatPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SenagaTerracePhoto,
+            SenagaWallPhoto,
+            SenagaAmpersandPhoto,
+            SenagaHeartPhoto,
+            SenagaPineapplePhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-4',
+            thumbnails: [
+              'col-span-2 row-span-2',
+              'row-start-3',
+              'row-start-3',
+              'row-span-3',
+              'row-span-3',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            UmikajiPhoto,
+            UmikajiTerraccePhoto,
+            UmikajiHealthPhoto,
+            UmikajiTogetherPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-25',
+            thumbnails: [
+              'col-span-14 row-span-2',
+              'col-span-7',
+              'col-span-7',
+              'col-span-4 col-start-22 row-span-2 row-start-1',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SenagaPlaneGrassPhoto,
+            SenagaPlaneSeaPhoto,
+            SenagaPlanePeachPhoto,
+            SenagaPlaneAnaPhoto,
+            { type: 'video', src: 'day-10-senaga-jet.mp4' },
+          ]}
+          classNames={{
+            root: 'grid-cols-14',
+            thumbnails: [
+              'col-span-3 row-span-3',
+              'col-span-3',
+              'col-span-3',
+              'col-span-3',
+              'col-span-8 col-start-7 row-span-3 row-start-1',
+            ],
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[SenagaCompassPhoto, SenagaRockPhoto]}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            AshibinaaPhoto,
+            AshibinaaTopPhoto,
+            AshibinaaTentPhoto,
+            AshibinaaSpacePhoto,
+            AshibinaaAbcMartPhoto,
+          ]}
+          maxVisible={1}
+          classNames={{
+            root: 'flex',
+          }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid items={[IiasPhoto]} classNames={{ root: 'md:w-7/10' }} />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
+          items={[
+            SushiroPhoto,
+            SushiroEelMayoPhoto,
+            SushiroEelAvocadoPhoto,
+            SushiroSalmonPhoto,
+            SushiroInariPhoto,
+            SushiroOysterFriedPhoto,
+            SushiroOysterPhoto,
+            SushiroBasilPhoto,
+            SushiroTunaPhoto,
+            SushiroScallopPhoto,
+            SushiroEggPhoto,
+            SushiroCroquettePhoto,
+            SushiroFriesPhoto,
+          ]}
+          classNames={{
+            root: 'grid-cols-6',
+            thumbnails: ['col-span-3 row-span-2'],
           }}
         />
       </PageSection>
