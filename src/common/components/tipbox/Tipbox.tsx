@@ -44,13 +44,16 @@ import BernardThumbsup from '@/public/images/sticker-thumbsup-bernard.png';
 //   );
 // };
 
-export const Tipbox = () => {
+interface TipboxProps {
+  children: string;
+}
+
+export const Tipbox = ({ children }: TipboxProps) => {
   return (
     <div className="relative w-full pl-10">
       {/* 1. The tipbox div determines the dynamic height based on text content */}
       <div className="min-h-16 rounded-lg border border-amber-400 bg-amber-100 py-4 pr-4 pl-12">
-        This is a tipbox. Some recommendations. This is a tipbox. Some
-        recommendations. This is a tipbox. Some recommendations
+        {children}
       </div>
 
       {/* 2. Absolute overlay pinned strictly to top-0 and bottom-0 of the tipbox */}

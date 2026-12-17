@@ -47,10 +47,31 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
+        Out of office mode officially activated! After months of looking forward
+        to an autumn escape, the countdown was finally over and we were ready to
+        trade Singapore&apos;s humidity for Okinawa&apos;s crisp November
+        breeze. Arriving at Changi Airport Terminal 2 well ahead of schedule
+        gave us plenty of time to breeze through check-in and make our way to
+        the lounge.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid
           items={[DeparturePhoto]}
           classNames={{ root: 'md:w-4/5 lg:w-3/5' }}
         />
+      </PageSection>
+
+      <PageSection>
+        Having already visited a few lounges across Changi in the past, we did a
+        quick check beforehand to see what was accessible near Terminal 2 and
+        decided to give the SATS Premier Lounge over at Terminal 3 a try
+        instead, especially after seeing plenty of good reviews about it online.
+        After hopping on the Skytrain through the transit area and making quite
+        a long walk all the way to the end of the terminal, we finally arrived.
+        Stepping inside, we were greeted by an impressive spread of free-flow
+        options that catered to every craving, from hearty hot dishes to a crisp
+        selection of salads, cold cuts, fresh fruits, and cereals.
       </PageSection>
 
       <PageSection>
@@ -85,6 +106,27 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
+        <div className="flex flex-col gap-y-4">
+          <div className="mt-4">
+            <Tipbox>
+              Enjoy complimentary access to the SATS Premier Lounge through
+              Priority Pass, a handy perk that comes with holding the DBS
+              Altitude Card.
+            </Tipbox>
+          </div>
+        </div>
+      </PageSection>
+
+      <PageSection>
+        One interesting touch we noticed was that they even offered a self-cook
+        DIY Signature Laksa station, so of course we had to give it a try. Being
+        able to blanch our own noodles, load up on toppings, and ladle that
+        rich, fragrant coconut broth made for a fun pre-flight activity, while
+        giving us one last comforting taste of Singapore before flying off to
+        Japan.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid
           items={[
             SatsLaksaBoyPhoto,
@@ -101,6 +143,14 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
+        After fueling up, we took a quick walk around the rest of the lounge to
+        see what other amenities they had before heading off. Aside from the
+        spacious main seating area, we also spotted clean, private shower
+        facilities available for guests looking to freshen up before a long
+        flight.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid
           items={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
           maxVisible={1}
@@ -112,26 +162,14 @@ export const ItineraryDay0 = () => {
       </PageSection>
 
       <PageSection>
+        We left the lounge after that, took the Skytrain back to Terminal 2, and
+        made our way to the boarding gate. Looking out at our aircraft parked
+        under the night lights, we settled in for the wait, full of anticipation
+        for the flight ahead to Okinawa.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid items={[PlanePhoto]} classNames={{ root: 'lg:w-3/4' }} />
-      </PageSection>
-
-      <PageSection>
-        <div className="flex flex-col gap-y-4">
-          <div>Lorem ipsum</div>
-          <div className="mt-4">
-            <Tipbox />
-          </div>
-        </div>
-      </PageSection>
-
-      <PageSection>
-        <div className="flex flex-col">
-          <div>Lorem ipsum</div>
-          <div>Lorem ipsum</div>
-          <div>Lorem ipsum</div>
-          <div>Lorem ipsum</div>
-          <div>Lorem ipsum</div>
-        </div>
       </PageSection>
     </div>
   );
