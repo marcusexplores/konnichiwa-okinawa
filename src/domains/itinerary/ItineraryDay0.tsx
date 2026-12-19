@@ -168,7 +168,7 @@ export const ItineraryDay0 = () => {
         We left the lounge after that, took the Skytrain back to Terminal 2, and
         made our way to the boarding gate. Looking out at our aircraft parked
         under the night lights, we settled in for the wait, full of anticipation
-        for the flight ahead to Okinawa.
+        for the flight ahead to Osaka.
       </PageSection>
 
       <PageSection>

@@ -65,7 +65,46 @@ export const ItineraryDay1 = () => {
       </PageSection>
 
       <PageSection>
+        Waking up to the view of Japan outside the plane window immediately
+        lifted our spirits after the overnight flight. While the cabin crew left
+        a great first impression with their warm and attentive service, looking
+        smart in their updated soft beige uniforms paired with Peach&apos;s
+        signature pink scarves, we definitely had our reservations about the
+        seat comfort. It was not quite the economy seat you would hope for on a
+        7-hour flight, even by low-cost carrier standards. We will leave that
+        story for Day 12, as all thoughts of cramped seating faded the moment we
+        landed.
+        <br />
+        <br />
+        Disembarking directly onto the tarmac, ground staff kept everyone moving
+        briskly for safety reasons without stopping for photos, leaving us to
+        snap a quick shot while walking with the flow.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid items={[PlanePhoto]} classNames={{ root: 'md:w-3/4' }} />
+      </PageSection>
+
+      <PageSection>
+        After a fairly long walk to the immigration hall, we found everyone
+        queuing in a single combined line regardless of whether they had
+        completed Visit Japan Web. There was a section with self-service kiosks
+        ahead that still required a quick manual check afterward, and just as we
+        were about to reach them, staff routed our batch straight to the regular
+        manual counters instead. was a bit of a bummer since the kiosk queue
+        looked much quicker. To make matters worse, our line barely budged after
+        an officer ran into a complication with a lady at the counter. Sensing a
+        long delay, we promptly hopped over to the next lane, and true enough,
+        her issue took ages to sort out before she was finally escorted away.
+      </PageSection>
+
+      <PageSection>
+        Once we finally cleared immigration and made a quick pit stop at the
+        washroom, we realized there were no direct trains or city buses
+        departing from Terminal 2. Following the signs through the arrival hall,
+        we easily found the shuttle bus waiting area to transfer over to
+        Terminal 1 instead. Fortunately, we only had to wait a short while
+        before the shuttle pulled up.
       </PageSection>
 
       <PageSection>
