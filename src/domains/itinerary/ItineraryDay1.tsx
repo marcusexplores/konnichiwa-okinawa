@@ -76,9 +76,10 @@ export const ItineraryDay1 = () => {
         landed.
         <br />
         <br />
-        Disembarking directly onto the tarmac, ground staff kept everyone moving
-        briskly for safety reasons without stopping for photos, leaving us to
-        snap a quick shot while walking with the flow.
+        Disembarking directly onto the tarmac at Kansai International Airport
+        Terminal 2, ground staff kept everyone moving briskly for safety reasons
+        without stopping for photos, leaving us to snap a quick shot while
+        walking with the flow.
       </PageSection>
 
       <PageSection>
@@ -96,9 +97,8 @@ export const ItineraryDay1 = () => {
         an officer ran into a complication with a lady at the counter. Sensing a
         long delay, we promptly hopped over to the next lane, and true enough,
         her issue took ages to sort out before she was finally escorted away.
-      </PageSection>
-
-      <PageSection>
+        <br />
+        <br />
         Once we finally cleared immigration and made a quick pit stop at the
         washroom, we realized there were no direct trains or city buses
         departing from Terminal 2. Following the signs through the arrival hall,
@@ -112,6 +112,21 @@ export const ItineraryDay1 = () => {
           items={[AirportPhoto, AirportShuttlePhoto]}
           classNames={{ root: 'flex' }}
         />
+      </PageSection>
+
+      <PageSection>
+        In total, it took us around two hours to finally make our way out of the
+        airport and head over to the train station for our ride to Namba
+        Station. Usually, we would pre-book the Nankai Limited Express ticket on
+        Klook, but since we did not have a tight schedule today, we wanted the
+        flexibility of buying our fare on the spot and just taking a regular
+        train. After doing a quick balance check on our IC cards and topping
+        them up slightly, we checked in with the station staff, who pointed us
+        straight toward the Nankai gantry. Turns out we did not even need to
+        purchase a separate paper ticket, as we could simply tap in with our IC
+        cards and hop on whichever train arrived at the platform he recommended.
+        We ended up catching the Airport Express, which only added about ten
+        minutes to the journey compared to the Limited Express.
       </PageSection>
 
       <PageSection>
