@@ -255,6 +255,13 @@ export const ItineraryDay2 = () => {
 
       <PageSection>
         <MediaGrid
+          items={[{ type: 'video', src: 'day-2-resident-evil.mp4' }]}
+          classNames={{ root: 'md:w-4/5' }}
+        />
+      </PageSection>
+
+      <PageSection>
+        <MediaGrid
           items={[RamenShopPhoto, RamenSoupPhoto, RamenDryPhoto]}
           classNames={{
             root: 'grid-cols-9 md:w-3/5',
