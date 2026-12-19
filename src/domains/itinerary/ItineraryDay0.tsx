@@ -58,7 +58,7 @@ export const ItineraryDay0 = () => {
       <PageSection>
         <MediaGrid
           items={[DeparturePhoto]}
-          classNames={{ root: 'md:w-4/5 lg:w-3/5' }}
+          classNames={{ root: 'md:w-4/5 lg:w-7/10' }}
         />
       </PageSection>
 
@@ -134,10 +134,14 @@ export const ItineraryDay0 = () => {
             SatsLaksaRawPhoto,
             SatsLaksaPhoto,
           ]}
-          maxVisible={2}
           classNames={{
-            root: 'grid-cols-8 md:w-3/4',
-            thumbnails: ['col-span-3 row-span-2', 'col-span-5', 'col-span-5'],
+            root: 'grid-cols-12',
+            thumbnails: [
+              'col-span-3 row-span-2',
+              'col-span-5',
+              'col-span-5',
+              'col-span-4 col-start-9 row-span-2 row-start-1',
+            ],
           }}
         />
       </PageSection>
@@ -153,10 +157,9 @@ export const ItineraryDay0 = () => {
       <PageSection>
         <MediaGrid
           items={[SatsLoungePhoto, SatsShowerPhoto, SatsToiletPhoto]}
-          maxVisible={1}
           classNames={{
-            root: 'grid-cols-7 lg:w-3/4',
-            thumbnails: ['col-span-5', 'col-span-2'],
+            root: 'grid-cols-9',
+            thumbnails: ['col-span-5', 'col-span-2', 'col-span-2'],
           }}
         />
       </PageSection>

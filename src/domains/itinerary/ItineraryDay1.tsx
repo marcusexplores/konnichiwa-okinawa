@@ -126,10 +126,9 @@ export const ItineraryDay1 = () => {
             BlueBoxPhoto,
             { type: 'video', src: 'day-1-gachapon.mp4' },
           ]}
-          maxVisible={1}
           classNames={{
-            root: 'grid-cols-7 lg:w-4/5',
-            thumbnails: ['col-span-5', 'col-span-2'],
+            root: 'grid-cols-9',
+            thumbnails: ['col-span-5', 'col-span-2', 'col-span-2'],
           }}
         />
       </PageSection>
@@ -138,7 +137,7 @@ export const ItineraryDay1 = () => {
         <MediaGrid
           items={[StMarcCafePhoto, GodivaPhoto]}
           classNames={{
-            root: 'grid-cols-7 lg:w-3/4',
+            root: 'grid-cols-7 lg:w-6/7',
             thumbnails: ['col-span-2', 'col-span-5'],
           }}
         />
@@ -154,7 +153,7 @@ export const ItineraryDay1 = () => {
           ]}
           maxVisible={1}
           classNames={{
-            root: 'flex md:w-4/5 lg:w-4/7',
+            root: 'flex md:w-4/5 lg:w-7/10',
           }}
         />
       </PageSection>
@@ -169,9 +168,9 @@ export const ItineraryDay1 = () => {
             HotelToiletPhoto,
             HotelCabinetPhoto,
           ]}
-          maxVisible={1}
           classNames={{
-            root: 'flex md:w-3/4 lg:w-4/7',
+            root: 'grid-cols-6 lg:w-6/7',
+            thumbnails: ['col-span-2 row-span-2', 'col-span-2 row-span-2'],
           }}
         />
       </PageSection>
@@ -182,16 +181,21 @@ export const ItineraryDay1 = () => {
             IzumoEntrancePhoto,
             IzumoDoorPhoto,
             IzumoMomento,
-            IzumoWefiePhoto,
-            IzumoInteriorPhoto,
-            IzumoDrumPhoto,
             IzumoFoodPhoto,
             IzumoDrinkPhoto,
+            IzumoInteriorPhoto,
+            IzumoDrumPhoto,
+            IzumoWefiePhoto,
           ]}
-          maxVisible={2}
+          maxVisible={3}
           classNames={{
-            root: 'grid-cols-11 md:w-3/4',
-            thumbnails: ['col-span-5 row-span-2', 'col-span-6', 'col-span-6'],
+            root: 'grid-cols-26',
+            thumbnails: [
+              'col-span-7 row-span-2',
+              'col-span-10',
+              'col-span-10',
+              'col-span-9 col-start-18 row-span-2 row-start-1',
+            ],
           }}
         />
       </PageSection>
@@ -205,10 +209,10 @@ export const ItineraryDay1 = () => {
             Round1GashaaaanResultPhoto,
             Round1DarkEscapePhoto,
           ]}
-          maxVisible={1}
+          maxVisible={2}
           classNames={{
-            root: 'grid-cols-7 lg:w-3/4',
-            thumbnails: ['col-span-5', 'col-span-2'],
+            root: 'grid-cols-9',
+            thumbnails: ['col-span-5', 'col-span-2', 'col-span-2'],
           }}
         />
       </PageSection>

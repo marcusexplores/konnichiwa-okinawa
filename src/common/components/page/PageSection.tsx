@@ -33,8 +33,9 @@ const container = tv({
       [PAGE_SECTION_TYPE.STANDARD]: [
         'pt-10',
         'sm:pt-12',
-        'md:pt-16',
-        'lg:pt-24',
+        'md:pt-14 md:text-lg',
+        'lg:pt-16 lg:text-xl',
+        '2xl:pt-18 2xl:text-2xl',
       ],
       [PAGE_SECTION_TYPE.HEADER_BANNER]: ['px-0', 'sm:px-0', 'md:pt-19'],
     },

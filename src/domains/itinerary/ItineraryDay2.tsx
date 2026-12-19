@@ -65,8 +65,10 @@ export const ItineraryDay2 = () => {
       <PageSection>
         <MediaGrid
           items={[EntranceCrowdPhoto, EntranceGatePhoto, EntranceInsidePhoto]}
-          maxVisible={1}
-          classNames={{ root: 'flex' }}
+          classNames={{
+            root: 'grid-cols-3 lg:flex',
+            thumbnails: ['col-span-1', 'row-start-2', 'col-span-2 row-span-2'],
+          }}
         />
       </PageSection>
 
@@ -79,10 +81,15 @@ export const ItineraryDay2 = () => {
             { type: 'video', src: 'day-2-nintendo-flower.mp4' },
             { type: 'video', src: 'day-2-nintendo-coin.mp4' },
           ]}
-          maxVisible={1}
           classNames={{
-            root: 'grid-cols-9',
-            thumbnails: ['col-span-5', 'col-span-4'],
+            root: 'grid-cols-15',
+            thumbnails: [
+              'col-span-6',
+              'col-span-5',
+              'col-span-6 row-start-2',
+              'col-span-5 row-start-2',
+              'col-span-4 row-span-2',
+            ],
           }}
         />
       </PageSection>
@@ -137,10 +144,14 @@ export const ItineraryDay2 = () => {
             DonkeyKongStagePhoto,
             DonkeyKongCartPhoto,
           ]}
-          maxVisible={1}
           classNames={{
-            root: 'grid-cols-7 lg:w-4/5',
-            thumbnails: ['col-span-2', 'col-span-5'],
+            root: 'grid-cols-14 lg:grid-cols-21',
+            thumbnails: [
+              'col-span-4 lg:row-span-2',
+              'col-span-10 lg:row-span-2',
+              'col-span-7',
+              'col-span-7',
+            ],
           }}
         />
       </PageSection>
@@ -155,13 +166,18 @@ export const ItineraryDay2 = () => {
             FrierenScriptPhoto,
             FrierenEntrancePhoto,
             FrierenStreetPhoto,
-            FrierenChestPhoto,
             FrierenBeerPhoto,
+            FrierenChestPhoto,
           ]}
-          maxVisible={2}
           classNames={{
-            root: 'grid-cols-2 md:w-3/4',
-            thumbnails: ['col-span-1 row-span-2'],
+            root: 'grid-cols-13',
+            thumbnails: [
+              'col-span-5 row-span-3',
+              'col-span-4',
+              'col-span-4',
+              'col-span-4',
+              'col-span-4 col-start-10 row-span-3 row-start-1',
+            ],
           }}
         />
       </PageSection>
@@ -170,8 +186,8 @@ export const ItineraryDay2 = () => {
         <MediaGrid
           items={[HamikumaPopcornPhoto, SadakoPhoto, HotdogPhoto]}
           classNames={{
-            root: 'grid-cols-8 md:w-3/4',
-            thumbnails: ['col-span-5', 'col-span-3 row-span-2', 'col-span-5'],
+            root: 'grid-cols-9 md:w-3/4',
+            thumbnails: ['col-span-5', 'col-span-4 row-span-2', 'col-span-5'],
           }}
         />
       </PageSection>
