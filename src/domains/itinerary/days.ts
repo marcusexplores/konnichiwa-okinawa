@@ -72,7 +72,7 @@ export const days: ItineraryDay[] = [
     socialMediaDescription:
       "Rope-dropping Super Nintendo World, walking through Frieren's adventure, and catching Hogwarts at night. Here is our Day 2 USJ recap!",
     date: '17 November 2026',
-    headline: 'Full Throttle at USJ',
+    headline: 'Questing Through USJ',
     poemLines: [
       '朝一番でマリオの世界へ',
       'フリーレンの旅路に心を躍らせ',

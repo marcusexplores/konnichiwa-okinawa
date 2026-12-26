@@ -199,7 +199,7 @@ export const ItineraryDay2 = () => {
         to turn back now. Stuck inside, we ended up missing our original
         timed-entry slot for Frieren and had to give up on our other bookings,
         frantically refreshing the USJ app every hour as each ticket expired
-        until we finally managed to snag a 2:15pm slot instead.
+        until we finally managed to snag a post-lunch slot instead.
       </PageSection>
 
       <PageSection>
@@ -300,13 +300,13 @@ export const ItineraryDay2 = () => {
         The moment we stepped out of Super Nintendo World, we immediately set
         off to track down the Frieren attraction. A quick search online pointed
         us toward the Hollywood area, though we still could not quite figure out
-        the exact spot on the map. With our 2:15pm slot looming, we kicked into
-        a full speed-walk, asking park staff along the way to make sure we were
-        headed in the right direction. Right in the middle of our rush, we
-        happened to cross paths with the daytime parade! Since we had zero time
-        to stop and properly watch it, we had to settle for walking alongside
-        the route and filming whatever we could on the move, though spotting the
-        Pokémon float definitely put a big smile on our faces.
+        the exact spot on the map. With our slot looming, we kicked into a full
+        speed-walk, asking park staff along the way to make sure we were headed
+        in the right direction. Right in the middle of our rush, we happened to
+        cross paths with the daytime parade! Since we had zero time to stop and
+        properly watch it, we had to settle for walking alongside the route and
+        filming whatever we could on the move, though spotting the Pokémon float
+        definitely put a big smile on our faces.
       </PageSection>
 
       <PageSection>
