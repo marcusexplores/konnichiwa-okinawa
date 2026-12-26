@@ -17,6 +17,7 @@ import { ItineraryDay11 } from './ItineraryDay11';
 import { ItineraryDay12 } from './ItineraryDay12';
 import Day0BannerImage from '@/public/images/banner-day-0.webp';
 import Day1BannerImage from '@/public/images/banner-day-1.webp';
+import Day2BannerImage from '@/public/images/banner-day-2.webp';
 
 interface ItineraryDay extends MetadataConfiguration {
   date: string;
@@ -78,7 +79,7 @@ export const days: ItineraryDay[] = [
       'ホグワーツの夜景に息を呑み',
       '熱々のラーメンで締めくくる一日',
     ],
-    banner: Day0BannerImage,
+    banner: Day2BannerImage,
     component: ItineraryDay2,
   },
   {
