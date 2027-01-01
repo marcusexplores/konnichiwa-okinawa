@@ -607,7 +607,10 @@ export const ItineraryDay4 = () => {
         </ExternalLinkButton>{' '}
         for dinner instead. Without a buffet option that night and a la carte
         dishes easily hitting around ¥3,000 each, we kept our order pretty
-        modest.
+        modest. We assumed we would have to pay on the spot, but the staff
+        offered the option to charge the bill to our room and settle it at
+        checkout, which was something we do not usually do, so we gladly went
+        ahead with that.
       </PageSection>
 
       <PageSection>
