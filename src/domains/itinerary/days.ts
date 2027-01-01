@@ -105,15 +105,17 @@ export const days: ItineraryDay[] = [
   {
     url: routes.itinerary.day4,
     title: 'Day 4',
-    description: 'Itinerary',
-    socialMediaDescription: 'Itinerary',
+    description:
+      'From catching a 4.30am flight out of Osaka to tasting Okinawa soba at Naha Airport and checking into our seaside resort, Day 4 kicks off island mode!',
+    socialMediaDescription:
+      'Leaving Osaka at dawn, tasting Okinawa soba and canelés at Naha Airport, and soaking in the coastal breeze at Sheraton Okinawa Sunmarina Resort!',
     date: '19 November 2026',
-    headline: 'headline',
+    headline: 'Hello, Okinawa',
     poemLines: [
-      '常夏のシンガポールを後に',
-      'ラウンジのラクサで旅の腹ごしらえ',
-      '夜の滑走路に胸を高鳴らせ',
-      '夢の日本へいま飛び立つ',
+      '朝の空飛び沖縄へ',
+      '青い海風浜辺散歩',
+      '大浴場で旅の疲れ癒し',
+      '夜の太鼓に心が躍る',
     ],
     banner: Day4BannerImage,
     component: ItineraryDay4,
