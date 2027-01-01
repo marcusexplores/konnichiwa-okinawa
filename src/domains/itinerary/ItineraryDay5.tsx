@@ -1,5 +1,6 @@
 'use client';
 
+import { ExternalLinkButton } from '@/src/common/components/button';
 import { PageSection } from '@/src/common/components/layout';
 import { MediaGrid } from '@/src/common/components/media';
 import AwamoriPhoto from '@/public/photos/day-5-awamori.webp';
@@ -68,6 +69,25 @@ export const ItineraryDay5 = () => {
   return (
     <>
       <PageSection>
+        Starting our first full morning in Okinawa properly, we headed down for
+        the buffet breakfast at{' '}
+        <ExternalLinkButton
+          href="https://tabelog.com/en/okinawa/A4703/A470303/47019546/"
+          variant="food"
+        >
+          Dining Room SENSES
+        </ExternalLinkButton>{' '}
+        . The spread had a solid mix of choices, including their signature
+        croissant. Whenever a fresh tray came out of the oven, the staff would
+        call out an announcement across the dining room. Being right at the back
+        of the queue meant we missed out on the first batch, which left us a
+        little bummed out, until they restocked another tray fairly quickly with
+        nobody lining up. Crisp and buttery, it was quite nice and worth the
+        short wait. Just like the night before, we charged the meal straight to
+        our room and walked out feeling rich, fully knowing we were going to cry
+        when checkout day arrived.
+      </PageSection>
+      <PageSection>
         <MediaGrid
           items={[
             BreakfastShumaiPhoto,
@@ -100,7 +120,7 @@ export const ItineraryDay5 = () => {
           ]}
           maxVisible={4}
           classNames={{
-            root: 'grid-cols-8 md:w-6/7',
+            root: 'grid-cols-8',
             thumbnails: [
               'col-span-3',
               'col-span-3',
@@ -113,6 +133,53 @@ export const ItineraryDay5 = () => {
       </PageSection>
 
       <PageSection>
+        After digesting breakfast, we headed down to the beach counter when it
+        was time for our water sports and asked for the Marine Set. Strong winds
+        were still blowing that morning, so the staff explained that our boat
+        snorkel would have to be switched to a beach snorkel instead. We agreed
+        to the change and asked whether the package price would be lowered.
+        After running the numbers, they confirmed the rate stayed the same since
+        the bundled set was already cheaper than paying for each activity
+        individually. Having come all the way here, skipping it would leave us
+        with nothing else to do anyway, so we went right ahead with it.
+        <br />
+        <br />
+        Before calling the instructor over, the staff told us to get changed
+        first. We headed into the locker and changing room right beside the
+        counter, only to pause halfway and second-guess whether we had
+        understood the instructions properly. Surely she meant changing into our
+        swimming attire, yet we wondered if stripping down would leave us
+        freezing out in the open without a wetsuit, and whether the pants we
+        already had on were fine to wear. Rather than risk showing up
+        underdressed or awkward, we put everything back on and walked right back
+        to the counter to double-check. As it turned out, our pants were
+        completely fine and we were supposed to keep our clothes on until it was
+        time to slip into a wetsuit later.
+        <br />
+        <br />
+        Once everything was sorted out, we waited by the counter while the staff
+        called over our instructor. Before long, a dashing young man named Shoji
+        walked up to greet us. Just as we were about to head off with him, we
+        noticed they offered underwater camera rentals and asked about getting
+        one. Shoji gently talked us out of it, explaining that the water was too
+        murky that day and the photos probably would not turn out nicely.
+        Appreciating his honesty, we took his advice and followed him over to
+        get fitted for our wetsuits.
+        <br />
+        <br />
+        Walking a short distance over to the gear store, Shoji showed us how to
+        properly put on a wetsuit since it was our first time wearing one. He
+        also checked our shoe sizes to estimate the right flippers and asked for
+        our spectacle degrees so he could match us with prescription snorkel
+        masks. Surprisingly, everything fit us right on the first try. Once the
+        fitting was done, he told us to bring the gear back to the changing room
+        to get dressed. That immediately sparked a new worry, since the changing
+        room door required our room keycard to unlock and locking it inside
+        would trap us out later. Fortunately, Shoji let us know we could simply
+        leave our keycard with the beach counter staff for safekeeping.
+      </PageSection>
+
+      <PageSection>
         <MediaGrid
           items={[SnorkelStartPhoto, SnorkelEndPhoto]}
           classNames={{
@@ -120,6 +187,19 @@ export const ItineraryDay5 = () => {
             thumbnails: ['col-span-4', 'col-span-7'],
           }}
         />
+      </PageSection>
+
+      <PageSection>
+        With our keycard safely held at the counter and our wetsuits zipped up,
+        we headed over to the shoreline with Shoji. Wetsuit rental came included
+        in the Marine Set package, so there were no extra fees to worry about.
+        Nobody else had signed up for water sports that morning either, meaning
+        we had a private instructor all to ourselves. Before stepping into the
+        sea, Shoji showed us how to coat the inside of our masks with
+        anti-fogging solution and give them a quick rinse in seawater without
+        wiping or touching the lenses afterward. Once our flippers were on, we
+        waded in and were relieved to find that the thick, windproof material
+        kept us surprisingly warm even after getting completely soaked.
       </PageSection>
 
       <PageSection>
