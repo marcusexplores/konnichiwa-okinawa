@@ -200,6 +200,22 @@ export const ItineraryDay5 = () => {
         wiping or touching the lenses afterward. Once our flippers were on, we
         waded in and were relieved to find that the thick, windproof material
         kept us surprisingly warm even after getting completely soaked.
+        <br />
+        <br />
+        Adjusting to the snorkel mask felt awkward at first since it pinched our
+        noses shut and forced us to breathe solely through the mouthpiece,
+        though we got the hang of it after a few minutes. Waddling slowly into
+        deeper water near the shoreline, we followed Shoji toward a bridge and
+        swam underneath it, which marked the furthest boundary allowed given the
+        choppy weather. Throughout the swim, he pointed out where to look and
+        named the marine life around us, including larger reef fish, a local
+        Okinawan variety called ojisan, and clownfish hiding in the coral that
+        he affectionately called Nemo. As our session neared its end, we drifted
+        closer to shore where Shoji handed us pieces of bread to scatter,
+        immediately drawing a lively swarm of fish right up to us. He even
+        scooped up a sea cucumber and passed it around for us to hold, right up
+        until it started oozing orange liquid and we hurriedly let it go. Once
+        the last of the bread ran out, we finally headed back onto the sand.
       </PageSection>
 
       <PageSection>
